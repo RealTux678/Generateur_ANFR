@@ -468,6 +468,10 @@ public class A_Generateur_ANFR_Cartotelco {
                             String[] tk = tokens[csvIndexes[6]].split("T");
                             tokens[csvIndexes[6]] = tk[0];
                         }
+                        if (tokens[csvIndexes[6]].contains(" ")) {
+                            String[] tk = tokens[csvIndexes[6]].split(" ");
+                            tokens[csvIndexes[6]] = tk[0];
+                        }
 
                         if (tokens[csvIndexes[6]].contains("/")) {
                             splitter = "/";     //FORMAT DD/MM/YYYY

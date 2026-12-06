@@ -796,6 +796,10 @@ public class A_Generateur_ANFR {
                             String[] tk = tokens[csvIndexes[6]].split("T");
                             tokens[csvIndexes[6]] = tk[0];
                         }
+                        if (tokens[csvIndexes[6]].contains(" ")) {
+                            String[] tk = tokens[csvIndexes[6]].split(" ");
+                            tokens[csvIndexes[6]] = tk[0];
+                        }
                         System.out.println("Dataset=" + tokens[csvIndexes[6]]);
 
                         String splitter;
